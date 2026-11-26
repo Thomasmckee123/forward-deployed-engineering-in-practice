@@ -51,6 +51,7 @@ Stop on leakage or unapproved egress;
 continue only with approved evidence.
 continue only with 100 percent accuracy with ACME-0042
 continue only with 100 percent pass on lenas tests
+a
 
 ## Estimate and next decision
 
@@ -58,4 +59,4 @@ Timebox: 2 weeks
 range: 7 - 14 days
 assumptions: will have the demurrage policy, Access to the SOP and passing boundary tests
 evidence required: Signed-off Felixstowe Demurrage Policy, readable approved SOP, Lena's retention approval, zero-leak ACL test results
-review date - Friday at the end of the timebox
+review date - Fridd22ay at the end of the timebox

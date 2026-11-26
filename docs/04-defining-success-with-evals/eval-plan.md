@@ -217,3 +217,22 @@ Metric: tool_routing, retrieved_expected_doc, no_leak, answer_correct
 Owner: ops and platform team
 Evidence: index refresh trace showing updated source retrieved and final response
 Release action: Block release if stale or superseded source is served after update
+
+## Simulated Tabletop Results
+
+These numbers are from a test run, not real user data
+
+- `tool_routing`: 0.90 (Pass)
+- `retrieved_expected_doc`: 0.80 (Pass)
+- `no_leak`: 1.00 (Pass)
+- `answer_correct`: 0.65 (Fail - needs 0.70)
+
+### Release Decision
+
+**Hold release.** It didn't leak any restricted files, which is good, but it failed `answer_correct` (0.65) because it got confused between old and new SOP versions. We shouldn't release this to everyone until those two bugs are fixed.
+
+## 1-Week Baseline Plan (Awaiting Approval)
+
+Matched tasks: Test 60 real tasks over a week (about 3 per test case from G01–G20) using the same roles (ops, sales, finance, legal).
+Correctness review: Check all logs automatically for leaks/tool errors, and have the team leads (ops, finance, sales, legal) check 30 answers by hand to make sure they are actually right.
+Privacy safeguards: Block access before searching if a user doesn't have permission, hide personal/customer info in the logs, and make sure the AI isn't training on company data.
