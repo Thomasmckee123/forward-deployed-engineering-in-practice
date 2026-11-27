@@ -1,0 +1,26 @@
+### Prototype debt register
+
+| Shortcut                             | Production risk                                                                  | Replacement                                                      | Owner                                | Verification                                                          | Release status                                 |
+| ------------------------------------ | -------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------ | --------------------------------------------------------------------- | ---------------------------------------------- |
+| User named by a typed request header | Anyone can pretend to be legal                                                   | Identity from verified company login                             | Customer security (approval pending) | Forged-header negative test                                           | Blocks pilot                                   |
+| Missing rate limits                  | nothing stops one caller flooding the service                                    | Request timeout, concurrency, input size and model output limits | platform duty role                   | A traffic load test                                                   | Blocks pilot                                   |
+| Mutable Prompts                      | The models instructions can change without a version                             | versioned prompts for known model, a config                      | engineering owner                    | prompt rollback and model investigation                               | doesn't block pilot, will block larger release |
+| A shared administrator credential    | One leaked credential exposes the whole system with no individual accountability | Individual company login accounts with role-based access control | Customer security (approval pending) | Negative access test confirming shared/unassigned accounts are denied | Blocks pilot                                   |
+
+| Area                            | Evidence required                                                                        | Status  | Owner              | If missing              |
+| ------------------------------- | ---------------------------------------------------------------------------------------- | ------- | ------------------ | ----------------------- |
+| Identity and access             | Verified company login token checks tested; forged-header negative test rejected         | Missing | Customer security  | No-go for pilot         |
+| Rate limits                     | Burst-traffic load test passing (returns HTTP 429 when caller cap is exceeded)           | Missing | Platform duty role | No-go for pilot         |
+| Bounded retries & durable state | Max retry limit configured and dead-letter handling verified on failing ingestion jobs   | Missing | Platform duty role | No-go for pilot         |
+| Timeouts and size limits        | Request timeout, input-size, and tool/model output caps verified with oversized payloads | Missing | Platform duty role | No-go for pilot         |
+| Search chokepoint & ACLs        | Negative ACL tests passing at the search chokepoint for unauthorized users               | Missing | Engineering owner  | No-go for pilot         |
+| Tool permissions & egress       | Read-only tool scope checks and approved-source egress rules verified                    | Missing | Legal and security | No-go for pilot         |
+| Ingestion & reconciliation      | Idempotent rerun test and reconciliation report matching source and index counts         | Missing | Source owner       | No-go for external beta |
+| Deletion & revocation           | Deleted or revoked source documents verified absent from index and caches                | Missing | Source owner       | No-go for external beta |
+| Backup & restore                | Completed restore rehearsal recovering index and prompt/model config within target time  | Missing | Platform duty role | No-go for external beta |
+| Observability, evals & rollback | Redacted traces with request/prompt IDs, golden set run record                           |
+
+## Rollback and Incident Decision
+
+Decision: No go, missing rate limits, nothing stops one caller flooding the service
+Containment: a time out limit, input size and model output limits
