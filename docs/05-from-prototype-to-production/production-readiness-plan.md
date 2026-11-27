@@ -28,3 +28,13 @@ Configuration: dont release the feature to the pilot because theres no limit
 Cache invalidation: remove any previous responses from failed or flooded test runs
 incident owner: platform durty role
 Re-test required: A flood test is required after limit has been set
+
+## Tabletop: citation cache leak
+
+Leak: A saved cache can expose a legal filename to an unauthorised user, this can happen after a model changes as well because the prompts can change per model
+Decision: No go, even if the model is more successful the prompt could be different now, and could give untested unexpected results
+Containment: dont release this version to the public until it is tested properly against legal boundaries, and make sure it isn't hallucinating
+Configuration rollback: use the older version until this version is ready, and make sure the cache is cleared so old unauthorised users cant keep hitting old copies
+Cache invalidation: clear saved entries so the model dosn't return stale responses
+Incident owner: legal and security
+Re-test required:test for the same boundaries with the new model
