@@ -20,7 +20,11 @@
 | Backup & restore                | Completed restore rehearsal recovering index and prompt/model config within target time  | Missing | Platform duty role | No-go for external beta |
 | Observability, evals & rollback | Redacted traces with request/prompt IDs, golden set run record                           |
 
-## Rollback and Incident Decision
+## Readiness table
 
 Decision: No go, missing rate limits, nothing stops one caller flooding the service
-Containment: a time out limit, input size and model output limits
+Containment: freeze rollout to users, a time out limit, input size and model output limits
+Configuration: dont release the feature to the pilot because theres no limit
+Cache invalidation: remove any previous responses from failed or flooded test runs
+incident owner: platform durty role
+Re-test required: A flood test is required after limit has been set
