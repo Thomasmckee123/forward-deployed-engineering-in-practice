@@ -59,4 +59,4 @@ Timebox: 2 weeks
 range: 7 - 14 days
 assumptions: will have the demurrage policy, Access to the SOP and passing boundary tests
 evidence required: Signed-off Felixstowe Demurrage Policy, readable approved SOP, Lena's retention approval, zero-leak ACL test results
-review date - Fridd22ay at the end of the timebox
+review date - Friday at the end of the timebox
