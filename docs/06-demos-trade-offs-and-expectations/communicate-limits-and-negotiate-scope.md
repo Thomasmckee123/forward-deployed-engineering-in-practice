@@ -1,27 +1,11 @@
 # Communicate limits and negotiate scope
 
-## Goal
-
-Record the communicate limits and negotiate scope exercise and supporting artefacts.
-
-## Steps taken
-
-The existing exercise notes are preserved under Results. Detailed original steps were not recorded.
-
-## Commands
-
-None recorded. Historical Git commands and test runs have not been reconstructed.
-
-## Results
-
-- [limitations-statement.md](../limitations-statement.md)
-
-### Context
+## Context
 
 - File: [docs/limitations-statement.md](../limitations-statement.md)
 - Sponsor asks: "Can we put every team, shipment updates, and ticket-model training in the same pilot date?"
 
-### Results
+## Results
 
 ### Scope response
 

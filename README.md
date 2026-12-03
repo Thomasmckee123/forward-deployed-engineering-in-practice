@@ -25,16 +25,14 @@ From a fresh clone, open this README, follow the fourteen artefact links in orde
 13. [Runbook](docs/runbook.md)
 14. [Expansion recommendation](docs/expansion-recommendation.md)
 
-The role-boundaries document and some evidence notes are explicitly incomplete. Review them as gaps rather than completed exercises.
-
 ## Module evidence and snapshots
 
 | Module | Evidence folder | Required tag |
 | --- | --- | --- |
 | 01-the-forward-deployed-engineer-role | [Evidence](docs/01-the-forward-deployed-engineer-role/) | [module-01](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-01) |
-| 02-discovery-for-ai-engagements | [Evidence](docs/02-discovery-for-ai-engagements/) | [module-02](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-02) |
-| 03-data-and-feasibility-assessment | [Evidence](docs/03-data-and-feasibility-assessment/) | [module-03](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-03) |
-| 04-defining-success-with-evals | [Evidence](docs/04-defining-success-with-evals/) | [module-04](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-04) |
+| 02-discovery-for-ai-engagements | No separate evidence file in original work | [module-02](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-02) |
+| 03-data-and-feasibility-assessment | No separate evidence file in original work | [module-03](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-03) |
+| 04-defining-success-with-evals | No separate evidence file in original work | [module-04](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-04) |
 | 05-from-prototype-to-production | [Evidence](docs/05-from-prototype-to-production/) | [module-05](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-05) |
 | 06-demos-trade-offs-and-expectations | [Evidence](docs/06-demos-trade-offs-and-expectations/) | [module-06](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-06) |
 | 07-handover-operations-and-expansion | [Evidence](docs/07-handover-operations-and-expansion/) | [module-07](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-07) |
@@ -60,8 +58,4 @@ done
 gitleaks git .
 ```
 
-The heading check should print nothing. Passing it confirms section presence, not completed exercise content. Record actual check outputs in the submission evidence. Confirm the public repository and rendered documents in a private browser window before submission.
-
-## Review limitations
-
-The structure has been corrected, but the portfolio is not yet submission-ready. Newly added evidence notes identify missing exercise records. The role-boundaries document was empty and still needs its decisions written. The charter still needs the course-required rewrites, labels and measurable outcome. Existing rehearsal notes do not record the required Ana legal-filename rehearsal. Historical commands, approvals, peer reviews and measurements have not been invented. See the submission evidence for executed checks and outstanding public-access or submission steps.
+These are the course submission checks. The existing evidence files retain their original content; missing files or headings have not been filled with generated notes. Record actual outputs when completing the submission exercise.

@@ -23,17 +23,15 @@ First slice and excluded actions: The first pilot only covers read-only lookup o
 
 ## Linked artefacts
 
-- [Charter](engagement-charter.md)
-- [Role boundaries](role-boundaries.md)
-- [Discovery canvas](discovery-canvas.md)
-- [Discovery unknowns](discovery-question-log.md)
-- [Data inventory](data-inventory.md)
-- [Decomposition memo](decomposition-memo.md)
-- [Eval plan and golden questions](eval-plan.md)
-- [Readiness plan](production-readiness-plan.md)
-- [ADR](adr/0001-permission-aware-policy-pilot.md)
-- [Demo script](demo-script.md)
-- [Limitations statement](limitations-statement.md)
+- Charter: [engagement-charter.md](engagement-charter.md)
+- Role boundaries: [role-boundaries.md](role-boundaries.md)
+- Discovery canvas: [discovery-canvas.md](discovery-canvas.md)
+- Discovery unknowns: [discovery-question-log.md](discovery-question-log.md)
+- Data inventory: [data-inventory.md](data-inventory.md)
+- Decomposition memo: [decomposition-memo.md](decomposition-memo.md)
+- Eval plan & golden questions: [eval-plan.md](eval-plan.md) and [eval-plan.md#release-decision](eval-plan.md#release-decision)
+- Readiness plan & ADR: [production-readiness-plan.md](production-readiness-plan.md) and [adr/0001-permission-aware-policy-pilot.md](adr/0001-permission-aware-policy-pilot.md)
+- Demo script & limitations statement: [demo-script.md](demo-script.md) and [limitations-statement.md](limitations-statement.md)
 
 ## Responsibilities and coverage
 
