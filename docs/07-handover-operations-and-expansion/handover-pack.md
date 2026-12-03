@@ -23,15 +23,15 @@ First slice and excluded actions: The first pilot only covers read-only lookup o
 
 ## Linked artefacts
 
-- Charter: [engagement-charter.md](engagement-charter.md)
-- Role boundaries: [role-boundaries.md](role-boundaries.md)
-- Discovery canvas: [discovery-canvas.md](discovery-canvas.md)
-- Discovery unknowns: [discovery-question-log.md](discovery-question-log.md)
-- Data inventory: [data-inventory.md](data-inventory.md)
-- Decomposition memo: [decomposition-memo.md](decomposition-memo.md)
-- Eval plan & golden questions: [eval-plan.md](eval-plan.md) and [eval-plan.md#release-decision](eval-plan.md#release-decision)
-- Readiness plan & ADR: [production-readiness-plan.md](production-readiness-plan.md) and [adr/0001-permission-aware-policy-pilot.md](adr/0001-permission-aware-policy-pilot.md)
-- Demo script & limitations statement: [demo-script.md](demo-script.md) and [limitations-statement.md](limitations-statement.md)
+- Charter: `docs/01-the-forward-deployed-engineer-role/write-the-engagement-charter.md`
+- Role boundaries: `docs/01-the-forward-deployed-engineer-role/map-role-boundaries.md`
+- Discovery canvas: `docs/02-discovery-for-ai-engagements/build-the-discovery-canvas.md`
+- Discovery unknowns: `docs/02-discovery-for-ai-engagements/resolve-discovery-unknowns.md`
+- Data inventory: `docs/03-data-and-feasibility-assessment/build-the-data-inventory.md`
+- Decomposition memo: `docs/03-data-and-feasibility-assessment/write-the-decomposition-memo.md`
+- Eval plan & golden questions: `docs/04-defining-success-with-evals/design-twenty-golden-questions.md` and `docs/04-defining-success-with-evals/make-a-release-decision.md`
+- Readiness plan & ADR: `docs/05-from-prototype-to-production/create-the-production-readiness-plan.md` and `docs/05-from-prototype-to-production/record-the-architecture-decision.md`
+- Demo script & limitations statement: `docs/06-demos-trade-offs-and-expectations/write-and-rehearse-the-demo.md` and `docs/06-demos-trade-offs-and-expectations/communicate-limits-and-negotiate-scope.md`
 
 ## Responsibilities and coverage
 

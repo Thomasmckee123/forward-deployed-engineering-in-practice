@@ -4,8 +4,8 @@ Status: Proposed; tabletop only
 
 ## Files created
 
-- [handover-pack.md](../handover-pack.md)
-- [runbook.md](../runbook.md)
+- `/handover-pack.md`
+- `/runbook.md`
 
 ## Tabletop rehearsal
 
