@@ -25,6 +25,8 @@ From a fresh clone, open this README, follow the fourteen artefact links in orde
 13. [Runbook](docs/runbook.md)
 14. [Expansion recommendation](docs/expansion-recommendation.md)
 
+The role-boundaries document and some evidence notes are explicitly incomplete. Review them as gaps rather than completed exercises.
+
 ## Module evidence and snapshots
 
 | Module | Evidence folder | Required tag |
@@ -37,7 +39,7 @@ From a fresh clone, open this README, follow the fourteen artefact links in orde
 | 06-demos-trade-offs-and-expectations | [Evidence](docs/06-demos-trade-offs-and-expectations/) | [module-06](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-06) |
 | 07-handover-operations-and-expansion | [Evidence](docs/07-handover-operations-and-expansion/) | [module-07](https://github.com/Thomasmckee123/forward-deployed-engineering-in-practice/tree/module-07) |
 
-Tag links name the required snapshots; their existence must be confirmed by the remote tag check. Missing tags must not be treated as completed historical modules.
+Tags 01–06 are reconstructed pointers to the last identifiable historical commit for each module. They preserve the work as it was, including missing evidence and the former file layout; they do not certify completion. Use the evidence-folder links above for the corrected current layout. Tag 07 identifies this submission preparation.
 
 [Evidence template](docs/evidence-template.md)
 
@@ -60,6 +62,6 @@ gitleaks git .
 
 The heading check should print nothing. Passing it confirms section presence, not completed exercise content. Record actual check outputs in the submission evidence. Confirm the public repository and rendered documents in a private browser window before submission.
 
-## Work still pending
+## Review limitations
 
-The structure has been corrected, but the portfolio is not yet submission-ready. Newly added evidence notes identify missing exercise records. The role-boundaries document was empty and still needs its decisions written. The charter still needs the course-required rewrites, labels and measurable outcome. Existing rehearsal notes do not record the required Ana legal-filename rehearsal. Historical commands, approvals, peer reviews and measurements have not been invented. Remote tags, history scanning and fresh-clone rendering must be verified before claiming completion.
+The structure has been corrected, but the portfolio is not yet submission-ready. Newly added evidence notes identify missing exercise records. The role-boundaries document was empty and still needs its decisions written. The charter still needs the course-required rewrites, labels and measurable outcome. Existing rehearsal notes do not record the required Ana legal-filename rehearsal. Historical commands, approvals, peer reviews and measurements have not been invented. See the submission evidence for executed checks and outstanding public-access or submission steps.

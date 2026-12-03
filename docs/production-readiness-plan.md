@@ -18,7 +18,7 @@
 | Ingestion & reconciliation      | Idempotent rerun test and reconciliation report matching source and index counts         | Missing | Source owner       | No-go for external beta |
 | Deletion & revocation           | Deleted or revoked source documents verified absent from index and caches                | Missing | Source owner       | No-go for external beta |
 | Backup & restore                | Completed restore rehearsal recovering index and prompt/model config within target time  | Missing | Platform duty role | No-go for external beta |
-| Observability, evals & rollback | Redacted traces with request/prompt IDs, golden set run record                           |
+| Observability, evals & rollback | Redacted traces with request/prompt IDs, golden set run record | Missing | Engineering owner (proposed) | Readiness evidence pending |
 
 ## Readiness table
 
