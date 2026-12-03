@@ -23,15 +23,17 @@ First slice and excluded actions: The first pilot only covers read-only lookup o
 
 ## Linked artefacts
 
-- Charter: `docs/01-the-forward-deployed-engineer-role/write-the-engagement-charter.md`
-- Role boundaries: `docs/01-the-forward-deployed-engineer-role/map-role-boundaries.md`
-- Discovery canvas: `docs/02-discovery-for-ai-engagements/build-the-discovery-canvas.md`
-- Discovery unknowns: `docs/02-discovery-for-ai-engagements/resolve-discovery-unknowns.md`
-- Data inventory: `docs/03-data-and-feasibility-assessment/build-the-data-inventory.md`
-- Decomposition memo: `docs/03-data-and-feasibility-assessment/write-the-decomposition-memo.md`
-- Eval plan & golden questions: `docs/04-defining-success-with-evals/design-twenty-golden-questions.md` and `docs/04-defining-success-with-evals/make-a-release-decision.md`
-- Readiness plan & ADR: `docs/05-from-prototype-to-production/create-the-production-readiness-plan.md` and `docs/05-from-prototype-to-production/record-the-architecture-decision.md`
-- Demo script & limitations statement: `docs/06-demos-trade-offs-and-expectations/write-and-rehearse-the-demo.md` and `docs/06-demos-trade-offs-and-expectations/communicate-limits-and-negotiate-scope.md`
+- [Charter](engagement-charter.md)
+- [Role boundaries](role-boundaries.md)
+- [Discovery canvas](discovery-canvas.md)
+- [Discovery unknowns](discovery-question-log.md)
+- [Data inventory](data-inventory.md)
+- [Decomposition memo](decomposition-memo.md)
+- [Eval plan and golden questions](eval-plan.md)
+- [Readiness plan](production-readiness-plan.md)
+- [ADR](adr/0001-permission-aware-policy-pilot.md)
+- [Demo script](demo-script.md)
+- [Limitations statement](limitations-statement.md)
 
 ## Responsibilities and coverage
 
