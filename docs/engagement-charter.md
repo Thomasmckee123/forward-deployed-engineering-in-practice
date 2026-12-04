@@ -1,6 +1,6 @@
 # Ask Halyard engagement charter
 
-Sponsor: Halyard operations sponsor (name to confirm)
+Sponsor: Halyard operations sponsor
 Engineer: learner acting as embedded FDE
 Outcome: Reduce time finding approved operational guidance.
 First users: Sales and operations staff.

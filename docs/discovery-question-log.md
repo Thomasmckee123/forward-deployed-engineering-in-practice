@@ -1,0 +1,42 @@
+# Ask Halyard discovery question log
+
+Status: Proposed follow-ups based on HF-BRIEF-01 and HF-INT-01. Owners and dates below are proposals, not accepted assignments or completed approvals. The original one-to-three-week phase estimate remains provisional and depends on the answers.
+
+## Questions to resolve
+
+| #   | Question                                                                                                                                  | Topic                 | Owner (role)                                                             | Evidence needed                                                                                                                         | Proposed date    | Decision it changes                                                                                                |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------ |
+| 1   | Who approves the current pilot policy and handling SOP, and can Tom obtain the owner list?                                                | Source authority      | Ops lead (Tom), with Priya helping identify the demurrage-policy request | Named authoritative owner and the exact approved file/version; HF-INT-01 Q2-Q3                                                          | Proposed: week 1 | Without an approved source, do not present the policy workflow as ready for real users                             |
+| 2   | How are updates approved, old versions removed and deleted or revoked sources excluded from search and saved answers?                     | Source freshness      | Ops source owner and engineering                                         | Approved-version list, update/deletion rules and planned refresh checks; HF-INT-01 Q3                                                   | Proposed: week 1 | Determines whether the assistant can reliably give current guidance and what refresh limitation must be stated     |
+| 3   | How will the service verify the user and map their team permissions, including missing identities and revoked access?                     | User identity         | Customer security                                                        | Approved identity/access mapping and negative-test plan; sales must not receive legal content or metadata; HF-INT-01 Q4                 | Proposed: week 1 | No real user release while identity or permission enforcement remains unapproved                                   |
+| 4   | Who approves the account/region rate card and its exact spreadsheet evidence, and who checks the financial consequences of a wrong quote? | Financial risk        | Sponsor to name the commercial/finance source owner                      | Approved rate-card version, account mapping, sheet/cell locators and review responsibility; HF-BRIEF-01 and HF-INT-01 Q6                | Proposed: week 2 | Rate-card lookup stays separate from the first policy workflow until these dependencies are validated              |
+| 5   | What data-flow, logging and retention evidence does Lena need, how long will review take, and may any text leave Halyard?                 | Retention and egress  | Legal lead (Lena) and customer security                                  | Reviewed data-flow diagram, retention/deletion rules and explicit external-transfer decision covering prompts and traces; HF-INT-01 Q5  | Proposed: week 1 | Use synthetic material while approvals are pending; do not send production text to a hosted model without approval |
+| 6   | Will the platform team operate the service, with what coverage, backup and escalation route?                                              | Operational ownership | Platform operations lead                                                 | Accepted operating responsibilities and a runbook rehearsal; HF-INT-01 Q10                                                              | Proposed: week 1 | No real-user handover or release without accepted operating ownership                                              |
+| 7   | Which matched tasks will be timed for one week, by what rules, and who checks whether each answer is correct?                             | Baseline measurement  | Priya, with ops lead and sponsor                                         | Proposed task sample, timing rules, correctness reviewer and privacy safeguards; HF-INT-01 Q1 and Q8                                    | Proposed: week 1 | Determines whether a later pilot can claim an improvement; the fifteen-minute estimate is not a measured saving    |
+| 8   | What is the definition of a supported answer, what response-time/cost targets are acceptable, and who signs off the pilot?                | Pilot acceptance      | Sponsor, with ops lead, legal/security and platform                      | Written acceptance criteria, approved source/page expectations, evaluation gates and approved service budgets; HF-INT-01 Q2, Q8 and Q11 | Proposed: week 2 | No production date, speed promise or acceptance is claimed until the relevant roles agree                          |
+
+## Scope request response
+
+Acknowledge the value: Updating a shipment from the same screen could save staff another step. It is worth investigating as a separate workflow.
+
+Keep the agreed boundary: Knowing a shipment reference does not give the assistant authority to change it. Tom keeps the first concept read-only: no shipment changes or credits. Writes introduce authorisation, audit and recovery requirements beyond answering a policy question. The current pilot remains one approved operations policy lookup, with no shipment updates. [HF-INT-01 Q9; decision]
+
+Offer a separate next step: Record shipment changes as a new discovery item. Ask the business owner and security to define who can approve a change, the human confirmation needed, the audit record, failure recovery and acceptance tests, then estimate that work separately. Until approved, users follow the existing human shipment change process. No new access or write permission is assumed. (Proposed decision; approval pending)
+
+## Written self-review
+
+Review type: Assisted written self-review of the discovery canvas against the supplied brief and interview. This is not a peer review, customer interview or timed cold-read rehearsal.
+
+Challenge: The canvas treats ACME-0042, 100% answer accuracy and a couple-second response as part of a successful first pilot. Did the supplied interview approve that whole scope and those targets?
+
+Finding: No. Q6 offers both a policy lookup and an account specific rate card example, but does not approve them as one first slice. Q8 asks for a one week baseline measurement and says Priya cannot approve a response time number. It does not describe a one week permissions estimate. Q3 requires a named owner to confirm the approved source. These distinctions must remain visible rather than becoming commitments.
+
+Decision recorded here: Keep the first slice to one approved read only operations policy lookup. Track account specific rate card work separately in question 4. Treat lookup time as an estimate, response time and cost targets as pending approval, and baseline measurement as question 7. Preserve the absolute no leak gate; do not substitute the canvas's proposed 100% answer accuracy goal for the four course evaluation thresholds.
+
+## Checks from the review:
+
+- Trace important claims to HF-BRIEF-01 or the relevant HF-INT-01 exchange. The table now identifies the source supporting each follow-up; the original canvas still needs more precise exchange level citations in places.
+- Keep contradictions visible: the sponsor wants a quick demonstration, while source, security, service budgets and platform ownership remain pending.
+- Give each question an owner, evidence needed, proposed date and affected decision, as recorded in the table.
+
+The scope clarification is recorded in this log. The original canvas wording has not been silently rewritten and still needs aligning with these decisions.

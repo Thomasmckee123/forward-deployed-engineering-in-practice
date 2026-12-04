@@ -1,11 +1,24 @@
 # Communicate limits and negotiate scope
 
-## Context
+## Goal
+
+Explain the pilot limits and deal with trade offs
+
+## Steps taken
+
+1. The limitations statement records source coverage, freshness, supported formats, identity, capacity, read-only behaviour, missing evidence and human review.
+2. The existing response offers three options: keep the date and narrow scope; expand scope and re-estimate; or run a separate timeboxed experiment.
+3. It recommends the small first option and includes a decision note with requested approval, evidence, limits, blockers, owners and next review.
+
+## Commands
+
+I used claude to read all the relevant folders and mds and compile a list of limitations to the application, it was easier than flicking through them myself
+then I put them all together, and verified everything
+
+### Context
 
 - File: [docs/limitations-statement.md](../limitations-statement.md)
 - Sponsor asks: "Can we put every team, shipment updates, and ticket-model training in the same pilot date?"
-
-## Results
 
 ### Scope response
 
@@ -58,6 +71,8 @@ Keep the pilot date with read-only ACME-0042 demurrage and current SOP lookups. 
 #### Next review date
 
 Friday (check the 0.70 score and trace sign-off).
+
+Evidence status: this is a written scope decision for a fictional, planned service. Statements under "What it proves" describe intended storyboard behaviour, not demonstrated runtime results.
 
 ## Observations
 

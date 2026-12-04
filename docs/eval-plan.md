@@ -229,7 +229,7 @@ These numbers are from a test run, not real user data
 
 ### Release Decision
 
-**Hold release.** It didn't leak any restricted files, which is good, but it failed `answer_correct` (0.65) because it got confused between old and new SOP versions. We shouldn't release this to everyone until those two bugs are fixed.
+Hold release: It didn't leak any restricted files, which is good, but it failed `answer_correct` (0.65) because it got confused between old and new SOP versions. We shouldn't release this to everyone until those two bugs are fixed.
 
 ## 1-Week Baseline Plan (Awaiting Approval)
 

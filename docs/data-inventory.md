@@ -1,4 +1,4 @@
-# Data Inventory Md
+# Data Inventory
 
 Source/store: Demurrage Policy(Felixstone)
 Owners: Priya, full owner list pending;
@@ -6,7 +6,7 @@ Format:PDF
 volume:Unknown;
 cadence: Periodic, usually quarterly changes;  
 access: Needed by sales to answer customer questions
-sensitivity:Must not expose legal content
+sensitivity: Must not expose legal content
 Authority: Felixstone must sign off
 Deletions: Previous policies must be deleted
 Quality Concerns: Misquoted rates or wrong answers

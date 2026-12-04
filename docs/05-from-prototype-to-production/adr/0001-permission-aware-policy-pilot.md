@@ -15,7 +15,7 @@ non-generative source search - it enforces tom's constraint against replacing mi
 
 ## Decision
 
-Recommend the local PostgreSQL-first slice for the lab.
+Recommend the local PostgreSQL first slice for the lab.
 Production promotion requires identity and source-owner approval.
 
 ## Consequences

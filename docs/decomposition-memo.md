@@ -14,23 +14,23 @@ What we know:
 - looking stuff up takes about 15 mins
   What we dont know:
 - We don't have the list of who owns each doc yet
-- We haven't confirmed who officialy controlls the handling documents
+- We haven't confirmed who officialy controls the handling documents
 - Actual file types haven't been confirmed
 
 ## Options
 
-Existing search clean-up: let staff clean up the folders themselves (no using AI to avoid hallucination and security issues)
+Existing search clean up: let staff clean up the folders themselves (no using AI to avoid hallucination and security issues)
 Control Permissions: Before the AI looks for an answer, make it do a check and programme it not to look
 
 ## Recommended thin slice
 
-Read-only policy lookup with source page and safe abstention.
+Read only policy lookup with source page and safe abstention.
 
 ## Work breakdown
 
-Approve source: (Get filestone demurrage policy, current SOP, data flow retention approval, 1 week permissions estimate and the owner list) ->
-parse sample: verify clean text extraction from sample docs ->
-test ACL: make sure the sales queries dont return legal docs names ->
+Approve source: (Get filestone demurrage policy, current SOP, data flow retention approval, 1 week permissions estimate and the owner list)
+parse sample: verify clean text extraction from sample docs
+test ACL: make sure the sales queries dont return legal docs names
 draft eval cases: check old legal docs, boundary tests, and old information.
 
 ## Dependencies and owners
@@ -51,7 +51,6 @@ Stop on leakage or unapproved egress;
 continue only with approved evidence.
 continue only with 100 percent accuracy with ACME-0042
 continue only with 100 percent pass on lenas tests
-a
 
 ## Estimate and next decision
 
