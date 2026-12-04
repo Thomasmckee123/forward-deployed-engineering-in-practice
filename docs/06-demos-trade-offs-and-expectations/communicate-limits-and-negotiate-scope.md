@@ -15,6 +15,8 @@ Explain the pilot limits and deal with trade offs
 I used claude to read all the relevant folders and mds and compile a list of limitations to the application, it was easier than flicking through them myself
 then I put them all together, and verified everything
 
+## Results
+
 ### Context
 
 - File: [docs/limitations-statement.md](../limitations-statement.md)
